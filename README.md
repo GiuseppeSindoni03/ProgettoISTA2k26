@@ -90,13 +90,6 @@ Tutta la documentazione tecnica, inclusi i diagrammi dell'architettura e le spec
 
 👉 [Documentazione Progetto](./documentazione/)
 
-## 👥 Contatti e Contributi
 
-Sviluppato da **Giuseppe Sindoni**. Se desideri contribuire, apri una Pull Request o segnala un Issue nella sezione dedicata.
 
----
 
-### Prossimi Passi Consigliati:
-
-* Ti piacerebbe che aggiungessi una sezione specifica su come configurare Docker per avviare entrambi i servizi (frontend e backend) con un solo comando?
-* Vuoi che personalizzi ulteriormente la sezione della documentazione con i nomi dei file che hai già caricato in quella cartella?
